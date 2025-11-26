@@ -91,7 +91,7 @@ graph TD
         Firestore -->|Retrieve History| Client
     end
     
-    API -->|Response (Audio + Text)| Client
+    API -->|"Response (Audio + Text)"| Client
     Client -->|Play Audio| User
 ```
 
